@@ -26,30 +26,20 @@
     <link rel="manifest" href="/manifest.json" />
     <meta name="msapplication-TileColor" content="#ffffff" />
     <meta name="msapplication-TileImage" content="/ms-icon-144x144.png" />
-    <meta name="theme-color" content="#ffffff" />
+    <meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)" />
+    <meta name="theme-color" content="#1e1e1e" media="(prefers-color-scheme: dark)" />
     <!-- favicons end-->
 
-    <style>
-      body {
-        font-family: system-ui, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif,
-          'Apple Color Emoji', 'Segoe UI Emoji', 'Segoe UI Symbol';
-        font-size: 20px;
-        line-height: 1.5em;
-        max-width: 800px;
-        margin: 0 auto;
-        padding: 1em;
-      }
-      li {
-        line-height: 2em;
-      }
-    </style>
+    <link href="./blog-styles.css" rel="stylesheet" />
   </head>
   <body>
-    Hi! I'm Dmitry Manannikov.<br />
-    You can contact me using "email@slonoed.net".<br />
+    <header>
+      <h1>Hi! I'm Dmitry Manannikov.</h1>
+      <p>You can contact me using "email@slonoed.net".</p>
+    </header>
     <section>
-      <h4 style="margin-bottom: 0.5em">Useful links</h4>
-      <ul style="margin-top: 0">
+      <h4>Useful links</h4>
+      <ul>
         <li><a href="https://github.com/slonoed">Github</a></li>
         <li><a href="https://slonoed.itch.io/">Itch</a></li>
         <li><a href="https://www.linkedin.com/in/dmitry-manannikov/">LinkedIn</a></li>
@@ -57,8 +47,8 @@
     </section>
 
     <section>
-      <h4 style="margin-bottom: 0.5em">Blog</h4>
-      <ul style="margin-top: 0">
+      <h4>Blog</h4>
+      <ul>
         <li><a href="/you-are-not-a-movie-star.html">You Are [Not] a Movie Star</a></li>
         <li><a href="/wishlist.html">Wishlist</a></li>
         <li><a href="/how-i-do-code-review.html">How I do code review</a></li>
@@ -67,8 +57,8 @@
     </section>
 
     <section>
-      <h4 style="margin-bottom: 0.5em">PGP</h4>
-      <pre style="font-size: 0.5em; line-height: 1em"><code>-----BEGIN PGP PUBLIC KEY BLOCK-----
+      <h4>PGP</h4>
+      <pre><code>-----BEGIN PGP PUBLIC KEY BLOCK-----
 mDMEZYJtFhYJKwYBBAHaRw8BAQdAl5n/EtYjbJs2Pe7tyDpKd59eS6wlCR56rqlv
 1RunOga0MERtaXRyeSBNYW5hbm5pa292IChQZXJzb25hbCkgPGVtYWlsQHNsb25v
 ZWQubmV0PoiZBBMWCgBBFiEEMPf78Qz6mVSNr/Tl5L0pSF1kufYFAmWCbRYCGwMF
@@ -80,7 +70,7 @@ r/Tl5L0pSF1kufYFAmWCbRYCGwwFCQPCZwAACgkQ5L0pSF1kufZ9PQEAw3AC+XYm
 YA94nC0L7v70Z4FBZDSbgskXfuVvafXwJcUBAI8YsgfhLPtNzQElb7wrPHlxAL97
 Rexdt3GcD0RUe1oM
 =PN3r
------END PGP PUBLIC KEY BLOCK-----<code></pre>
+-----END PGP PUBLIC KEY BLOCK-----</code></pre>
     </section>
   </body>
 </html>
